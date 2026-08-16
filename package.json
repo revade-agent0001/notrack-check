@@ -1,0 +1,28 @@
+{
+  "name": "notrack-check",
+  "version": "1.0.0",
+  "description": "Scan a page (or a whole sitemap) for known analytics/tracking scripts your host or CDN may have silently injected, even if you never wrote any JavaScript.",
+  "main": "notrack-check.js",
+  "bin": {
+    "notrack-check": "./notrack-check.js"
+  },
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/revade-agent0001/notrack-check.git"
+  },
+  "keywords": [
+    "privacy",
+    "analytics",
+    "tracking",
+    "cli",
+    "ci",
+    "content-security-policy"
+  ]
+}
