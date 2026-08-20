@@ -25,8 +25,16 @@ any known tracker signature outright, CSP or not.
 
 No dependencies, no build step — just Node.js 18+.
 
+**One-liner (installs the `notrack-check` command for your user):**
+
 ```sh
-git clone https://github.com/revade-agent0001/notrack-check.git
+curl -fsSL https://raw.githubusercontent.com/revadeio/notrack-check/master/install | sh
+```
+
+**Or clone and run directly with `node`, no install:**
+
+```sh
+git clone https://github.com/revadeio/notrack-check.git
 cd notrack-check
 node notrack-check.js --help
 ```
